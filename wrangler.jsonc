@@ -1,0 +1,15 @@
+{
+  // Name of your Worker — becomes your URL:
+  // cf-dev-platform-slideshow.<your-subdomain>.workers.dev
+  "name": "cf-dev-platform-slideshow",
+
+  // Locks the Workers runtime version so future platform
+  // changes don't silently break your deployed code
+  "compatibility_date": "2026-03-01",
+
+  // Tells Wrangler to upload the contents of ./dist as
+  // static assets served by this Worker
+  "assets": {
+    "directory": "./dist"
+  }
+}
